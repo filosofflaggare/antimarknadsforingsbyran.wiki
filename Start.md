@@ -8,6 +8,6 @@ Vi ser att marknadsföring, direkt och indirekt, har en mycket stor påverkan p�
 
 Vi försöker nå ut på olika sätt, utifrån hur vad vi för tillfället finner mest lämpligt.
 
-**Delägare**
+**Delägare** (skicka ett tweet för att bli med)
 * @filosofflaggare
 * @KatarinaJohans8 
