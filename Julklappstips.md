@@ -3,6 +3,7 @@
 * Klimatsmart middag
 * Kursavgifter
 * Växter
+* Böcker (e-böcker, ljudböcker, vanliga böcker)
 * "Virtuella" produkter - appar, filmer, e-prenumerationer, e-kurser
 * Tågresor
 * Reparation av befintlig produkt
