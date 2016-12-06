@@ -6,7 +6,7 @@ Vi ser att marknadsföring, direkt och indirekt, har en mycket stor påverkan p�
 
 *) Skadlig i den meningen att produkterna och tjänsterna, åtminstone i den omfattning de säljs, allvarligt skadar och förstör gemensamma, oersättliga värden.
 
-Vi försöker nå ut på olika sätt, utifrån hur vad vi för tillfället finner mest lämpligt. Allt det material vi tar fram är fritt för alla att sprida vidare.
+Vi försöker nå ut på olika sätt, utifrån hur vi för tillfället finner mest lämpligt. Allt det material vi tar fram är fritt för alla att sprida vidare.
 
 **Delägare** (skicka ett tweet för att bli med)
 * @filosofflaggare
