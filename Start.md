@@ -4,5 +4,5 @@
 
 **Delägare**
 
-@filosofflaggare
-@KatarinaJohans8 
+* @filosofflaggare
+* @KatarinaJohans8 
