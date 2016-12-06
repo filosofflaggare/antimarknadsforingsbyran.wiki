@@ -2,7 +2,7 @@
 
 Vi jobbar med respekt för människan bakom det vi kritiserar, en gnutta humor där vi lyckas med det, men framförallt med full övertygelse om att läget är mycket allvarligt.
 
-Vi ser att marknadsföring, direkt och indirekt, har en mycket stor påverkan på vad som kulturellt uppfattas som lyckat och vad som ger lycka. Och vi anser att sådan typ av marknadsföring av skadliga*) produkter och tjänster måste ifrågasättas och balanseras.
+Vi ser att marknadsföring, direkt och indirekt, har en mycket stor påverkan på vad som kulturellt uppfattas som lyckat och vad som ger lycka. Och vi anser att sådan typ av marknadsföring måste ifrågasättas och balanseras.
 
 *) Skadlig i den meningen att produkterna och tjänsterna, åtminstone i den omfattning de säljs, allvarligt skadar och förstör gemensamma, oersättliga värden.
 
