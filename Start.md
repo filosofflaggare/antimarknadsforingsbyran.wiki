@@ -8,6 +8,3 @@ Vi ser att marknadsföring, direkt och indirekt, har en mycket stor påverkan p�
 
 Vi försöker nå ut på olika sätt, utifrån hur vi för tillfället finner mest lämpligt. Allt det material vi tar fram är fritt för alla att sprida vidare.
 
-**Delägare** (skicka ett tweet för att bli med)
-* @filosofflaggare
-* @KatarinaJohans8 
